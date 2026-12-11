@@ -1,0 +1,5 @@
+study_id,source,location,dataset,target_expression,interpretation
+S007,https://arxiv.org/pdf/2402.05558,Table 1,CIFAR-10,x * 48.2%,x = 0.50 / 0.75 / 0.95
+S007,https://arxiv.org/pdf/2402.05558,Table 1,CINIC-10,x * 43.5%,x = 0.50 / 0.75 / 0.95
+S007,https://arxiv.org/pdf/2402.05558,Table 1,FEMNIST,x * 69.5%,x = 0.50 / 0.75 / 0.95
+S026,https://arxiv.org/pdf/2201.10899,Table II,CIFAR-10 and CIFAR-100,x * centralized accuracy,x = 0.70 / 0.80 / 0.90
